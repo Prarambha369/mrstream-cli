@@ -1,3 +1,4 @@
+# shellcheck shell=sh
 # Community Streams Plugin - powered by iptv-org
 # This plugin fetches open-source M3U playlists and parses them for mrstream-cli
 
