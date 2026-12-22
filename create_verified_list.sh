@@ -18,7 +18,7 @@ echo "#EXTM3U" > "$OUTPUT_FILE"
 
 # Process the log
 # Line format: ✅ WORKING | Title | URL
-grep "✅ WORKING" "$LOG_FILE" | while IFS='|' read -r status title url; do
+grep "✅ WORKING" "$LOG_FILE" | while IFS='|' read -r _ title url; do
     # Clean up whitespace
     clean_title=$(echo "$title" | sed 's/^[[:space:]]*//;s/[[:space:]]*$//')
     clean_url=$(echo "$url" | sed 's/^[[:space:]]*//;s/[[:space:]]*$//')

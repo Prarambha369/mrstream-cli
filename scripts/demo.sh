@@ -21,7 +21,6 @@ BOLD="\033[1m"
 DIM="\033[2m"
 GREEN="\033[32m"
 CYAN="\033[36m"
-YELLOW="\033[33m"
 RESET="\033[0m"
 
 demo_section() {
