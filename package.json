@@ -23,8 +23,5 @@
   "homepage": "https://github.com/Prarambha369/mrstream-cli#readme",
   "dependencies": {
     "playwright": "^1.61.1"
-  },
-  "devDependencies": {
-    "svg-term-cli": "^2.1.1"
   }
 }
