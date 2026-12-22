@@ -43,7 +43,7 @@ script -q -c "sh scripts/demo.sh" .assets/demo.typescript
 Generate a .webm recording (requires `asciinema` + `svg-term`):
 ```sh
 asciinema rec .assets/demo.cast -c "sh scripts/demo.sh"
-npx svg-term --in .assets/demo.cast --out .assets/demo.svg --window
+npx -p svg-term-cli svg-term --in .assets/demo.cast --out .assets/demo.svg --window
 ```
 
 </details>
